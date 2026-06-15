@@ -1,0 +1,61 @@
+# ====================================================================
+#                      BlackMarket Config
+# ====================================================================
+
+# General settings for the Black Market inventory system
+settings:
+  # The title displayed at the top of the GUI menu
+  gui-title: "<dark_gray>● <gradient:#ff5555:#ffaa00><bold>Black Market Shop</bold></gradient>"
+
+  # How many player slots are available in the inventory GUI (Must be a multiple of 9, max 54)
+  gui-size: 27
+
+# Restock configurations for the rotating items
+restock:
+  # The interval in seconds before the shop items cycle or refresh (e.g., 3600 = 1 hour)
+  interval-seconds: 3600
+
+  # The default stock assigned to limited items upon a new cycle
+  default-item-stock: 5
+
+# Custom item settings and base lore formats
+# Note: Item abilities (Shadow Blast, Dash) are validated cleanly via GameListeners/Skript!
+items:
+  melon-sword:
+    display-name: "<gradient:#fbff00:#00ff3c><bold>ᴍᴇʟᴏɴ ꜱᴡᴏʀᴅ</bold></gradient>"
+    lore:
+      - ""
+      - "<gray>A weapon forged from pure melon energy."
+      - "<yellow>Ability: <bold>LIGHTNING SHOCK</bold> <gray>(15% Chance)"
+      - "<gray>Strikes your opponent with thunderous force."
+      - ""
+      - "<gold>Price: <yellow>500 Tokens"
+
+  shadow-blade:
+    display-name: "<dark_gray><bold>ꜱʜᴀᴅᴏᴡ ʙʟᴀᴅᴇ</bold></dark_gray>"
+    lore:
+      - ""
+      - "<gray>Harness the void to scatter your foes."
+      - "<dark_purple>Ability: <bold>SHADOW BLAST</bold> <gray>(Right-Click)"
+      - "<gray>Blasts nearby entities away with massive knockback."
+      - "<red>Cooldown: <gray>20s"
+      - ""
+      - "<gold>Price: <yellow>750 Tokens"
+
+  dash-sword:
+    display-name: "<white><bold>ᴅᴀꜱʜ ꜱᴡᴏʀᴅ</bold></white>"
+    lore:
+      - ""
+      - "<gray>Slice through the wind and reposition instantly."
+      - "<aqua>Ability: <bold>DASH</bold> <gray>(Right-Click)"
+      - "<gray>Launches you forward at high velocities."
+      - "<red>Cooldown: <gray>20s"
+      - ""
+      - "<gold>Price: <yellow>600 Tokens"
+
+# Messages and system notifications (Supports Adventure MiniMessage formatting)
+messages:
+  prefix: "<dark_gray>[<gradient:#ffaa00:#ff5555><bold>BlackMarket</bold></gradient>]<reset> "
+  no-permission: "<red>You don't have permission to execute this command."
+  not-active: "<red>The Black Market is currently closed! Come back later."
+  cooldown-active: "<red>✖ Please wait for your ability to recharge!"

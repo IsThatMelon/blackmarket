@@ -1,0 +1,26 @@
+name: Blackmarket
+version: 1.0
+main: me.blackmarket.blackmarket.Blackmarket
+api-version: 1.21
+description: A custom Black Market utility plugin with specialized combat weapons.
+author: IsThatMelon
+
+commands:
+  blackmarket:
+    description: Open the rotating Black Market shop interface.
+    permission: blackmarket.use
+    aliases: [bm, bshop]
+  bmfstart:
+    description: Forcefully open the Black Market and restock items.
+    permission: blackmarket.admin
+  bmfstop:
+    description: Forcefully close the Black Market active session.
+    permission: blackmarket.admin
+
+permissions:
+  blackmarket.use:
+    description: Allows players to access and buy from the Black Market.
+    default: true
+  blackmarket.admin:
+    description: Allows full administrative control over market cycles.
+    default: op
